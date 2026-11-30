@@ -14,11 +14,11 @@ x install helm
 
 ## Code insight
 
-Total: **91,779** lines of code across **1335** files in the top 5 languages.
+Total: **92,007** lines of code across **1337** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 81,580 | 16,887 | 13,399 | 559 |
+| Go | 81,808 | 16,920 | 13,417 | 561 |
 | Yaml | 7,638 | 827 | 367 | 702 |
 | Bash | 728 | 131 | 83 | 3 |
 | Pan | 623 | 4 | 101 | 53 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.3.2` (2026-11-13)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,520 · **Forks**: 7,938 · **Open issues**: 8,556 · **Contributors**: 861
+- **Stars**: 30,527 · **Forks**: 7,943 · **Open issues**: 8,558 · **Contributors**: 862
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 4880 · **Open PRs**: 253 · **Closed issues**: 8289 · **Open issues**: 267 · **Commits**: 10054
+- **Releases**: 258 · **Merged PRs**: 4882 · **Open PRs**: 259 · **Closed issues**: 8291 · **Open issues**: 267 · **Commits**: 10056
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 36 | 76 | 1 | 28 | 26 |
-| last60d | 2026-09-30 | 3 | 74 | 133 | 2 | 44 | 50 |
-| 90d | 2026-08-31 | 7 | 112 | 168 | 7 | 56 | 81 |
-| last180d | 2026-06-02 | 15 | 312 | 227 | 56 | 84 | 386 |
-| 360d | 2025-12-04 | 32 | 546 | 244 | 165 | 110 | 883 |
-| last720d | 2024-12-09 | 58 | 1113 | 248 | 539 | 141 | 2282 |
+| 30d | 2026-10-31 | 1 | 37 | 83 | 1 | 29 | 28 |
+| last60d | 2026-10-01 | 3 | 75 | 140 | 2 | 46 | 52 |
+| 90d | 2026-09-01 | 5 | 113 | 170 | 7 | 57 | 83 |
+| last180d | 2026-06-03 | 15 | 312 | 233 | 58 | 84 | 388 |
+| 360d | 2025-12-05 | 32 | 547 | 250 | 166 | 110 | 885 |
+| last720d | 2024-12-10 | 58 | 1114 | 254 | 541 | 141 | 2284 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:24:58Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:00:00Z._
