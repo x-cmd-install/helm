@@ -14,11 +14,11 @@ x install helm
 
 ## 代码洞察
 
-合计: **92,298** 行代码（覆盖前 5 种语言、共 **1339** 个文件）。
+合计: **94,201** 行代码（覆盖前 5 种语言、共 **1348** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 82,099 | 17,008 | 13,447 | 563 |
+| Go | 84,002 | 17,599 | 13,776 | 572 |
 | Yaml | 7,638 | 827 | 367 | 702 |
 | Bash | 728 | 131 | 83 | 3 |
 | Pan | 623 | 4 | 101 | 53 |
@@ -26,7 +26,7 @@ x install helm
 
 ## OpenSSF Scorecard 评分
 
-总评分: **9.4 / 10**
+总评分: **9.2 / 10**
 
 评分最低的几项:
 
@@ -40,69 +40,69 @@ x install helm
 
 ## 发布
 
-- **最新版本**: `v4.3.2` (2026-11-13)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v3.22.2` (2026-12-06)
+- **最近提交**: 2026-12-06
 - **Release 含资产**: 36 个
 
 ## 流行度
 
-- **Star**: 30,604 · **Fork**: 7,952 · **开放 issue**: 8,561 · **贡献者**: 862
+- **Star**: 30,617 · **Fork**: 7,957 · **开放 issue**: 8,563 · **贡献者**: 862
 
 ## 累计统计
 
-- **发布数**: 258 · **已合并 PR**: 4886 · **开放 PR**: 265 · **已关闭 issue**: 8295 · **开放 issue**: 266 · **提交数**: 10059
+- **发布数**: 260 · **已合并 PR**: 4888 · **开放 PR**: 265 · **已关闭 issue**: 8295 · **开放 issue**: 268 · **提交数**: 10067
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 33 | 85 | 1 | 28 | 25 |
-| last60d | 2026-10-07 | 3 | 70 | 143 | 3 | 43 | 55 |
-| 90d | 2026-09-07 | 5 | 112 | 174 | 8 | 56 | 78 |
-| last180d | 2026-06-09 | 15 | 304 | 238 | 58 | 84 | 376 |
-| 360d | 2025-12-11 | 30 | 534 | 251 | 160 | 111 | 841 |
-| last720d | 2024-12-16 | 58 | 1108 | 257 | 540 | 141 | 2270 |
+| 30d | 2026-11-07 | 3 | 35 | 88 | 1 | 29 | 34 |
+| last60d | 2026-10-08 | 5 | 72 | 144 | 3 | 45 | 64 |
+| 90d | 2026-09-08 | 7 | 114 | 176 | 8 | 57 | 87 |
+| last180d | 2026-06-10 | 17 | 306 | 238 | 58 | 86 | 385 |
+| 360d | 2025-12-12 | 32 | 533 | 251 | 158 | 113 | 850 |
+| last720d | 2024-12-17 | 59 | 1108 | 257 | 538 | 143 | 2278 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [helm-v4.3.2-darwin-amd64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-amd64.tar.gz.asc) | 870 B | `native/darwin/x64` |
-| [helm-v4.3.2-darwin-amd64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-amd64.tar.gz.sha256.asc) | 870 B | `native/darwin/x64` |
-| [helm-v4.3.2-darwin-amd64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-amd64.tar.gz.sha256sum.asc) | 870 B | `native/darwin/x64` |
-| [helm-v4.3.2-darwin-arm64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-arm64.tar.gz.asc) | 870 B | `native/darwin/arm64` |
-| [helm-v4.3.2-darwin-arm64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-arm64.tar.gz.sha256.asc) | 870 B | `native/darwin/arm64` |
-| [helm-v4.3.2-darwin-arm64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-darwin-arm64.tar.gz.sha256sum.asc) | 870 B | `native/darwin/arm64` |
-| [helm-v4.3.2-linux-386.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-386.tar.gz.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-386.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-386.tar.gz.sha256.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-386.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-386.tar.gz.sha256sum.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-amd64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-amd64.tar.gz.asc) | 870 B | `native/linux/x64` |
-| [helm-v4.3.2-linux-amd64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-amd64.tar.gz.sha256.asc) | 870 B | `native/linux/x64` |
-| [helm-v4.3.2-linux-amd64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-amd64.tar.gz.sha256sum.asc) | 870 B | `native/linux/x64` |
-| [helm-v4.3.2-linux-arm.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm.tar.gz.asc) | 870 B | `native/linux/arm` |
-| [helm-v4.3.2-linux-arm.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm.tar.gz.sha256.asc) | 870 B | `native/linux/arm` |
-| [helm-v4.3.2-linux-arm.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm.tar.gz.sha256sum.asc) | 870 B | `native/linux/arm` |
-| [helm-v4.3.2-linux-arm64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm64.tar.gz.asc) | 870 B | `native/linux/arm64` |
-| [helm-v4.3.2-linux-arm64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm64.tar.gz.sha256.asc) | 870 B | `native/linux/arm64` |
-| [helm-v4.3.2-linux-arm64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-arm64.tar.gz.sha256sum.asc) | 870 B | `native/linux/arm64` |
-| [helm-v4.3.2-linux-loong64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-loong64.tar.gz.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-loong64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-loong64.tar.gz.sha256.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-loong64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-loong64.tar.gz.sha256sum.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-ppc64le.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-ppc64le.tar.gz.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-ppc64le.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-ppc64le.tar.gz.sha256.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-ppc64le.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-ppc64le.tar.gz.sha256sum.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-riscv64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-riscv64.tar.gz.asc) | 870 B | `native/linux/riscv64` |
-| [helm-v4.3.2-linux-riscv64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-riscv64.tar.gz.sha256.asc) | 870 B | `native/linux/riscv64` |
-| [helm-v4.3.2-linux-riscv64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-riscv64.tar.gz.sha256sum.asc) | 870 B | `native/linux/riscv64` |
-| [helm-v4.3.2-linux-s390x.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-s390x.tar.gz.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-s390x.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-s390x.tar.gz.sha256.asc) | 870 B | `other` |
-| [helm-v4.3.2-linux-s390x.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-linux-s390x.tar.gz.sha256sum.asc) | 870 B | `other` |
-| [helm-v4.3.2-windows-amd64.zip.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-amd64.zip.asc) | 870 B | `native/win/x64` |
-| [helm-v4.3.2-windows-amd64.zip.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-amd64.zip.sha256.asc) | 870 B | `native/win/x64` |
-| [helm-v4.3.2-windows-amd64.zip.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-amd64.zip.sha256sum.asc) | 870 B | `native/win/x64` |
-| [helm-v4.3.2-windows-arm64.zip.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-arm64.zip.asc) | 870 B | `native/win/arm64` |
-| [helm-v4.3.2-windows-arm64.zip.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-arm64.zip.sha256.asc) | 870 B | `native/win/arm64` |
-| [helm-v4.3.2-windows-arm64.zip.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.2/helm-v4.3.2-windows-arm64.zip.sha256sum.asc) | 870 B | `native/win/arm64` |
+| [helm-v4.3.3-darwin-amd64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-amd64.tar.gz.asc) | 265 B | `native/darwin/x64` |
+| [helm-v4.3.3-darwin-amd64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-amd64.tar.gz.sha256.asc) | 265 B | `native/darwin/x64` |
+| [helm-v4.3.3-darwin-amd64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-amd64.tar.gz.sha256sum.asc) | 265 B | `native/darwin/x64` |
+| [helm-v4.3.3-darwin-arm64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-arm64.tar.gz.asc) | 265 B | `native/darwin/arm64` |
+| [helm-v4.3.3-darwin-arm64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-arm64.tar.gz.sha256.asc) | 265 B | `native/darwin/arm64` |
+| [helm-v4.3.3-darwin-arm64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-darwin-arm64.tar.gz.sha256sum.asc) | 265 B | `native/darwin/arm64` |
+| [helm-v4.3.3-linux-386.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-386.tar.gz.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-386.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-386.tar.gz.sha256.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-386.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-386.tar.gz.sha256sum.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-amd64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-amd64.tar.gz.asc) | 265 B | `native/linux/x64` |
+| [helm-v4.3.3-linux-amd64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-amd64.tar.gz.sha256.asc) | 265 B | `native/linux/x64` |
+| [helm-v4.3.3-linux-amd64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-amd64.tar.gz.sha256sum.asc) | 265 B | `native/linux/x64` |
+| [helm-v4.3.3-linux-arm.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm.tar.gz.asc) | 265 B | `native/linux/arm` |
+| [helm-v4.3.3-linux-arm.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm.tar.gz.sha256.asc) | 265 B | `native/linux/arm` |
+| [helm-v4.3.3-linux-arm.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm.tar.gz.sha256sum.asc) | 265 B | `native/linux/arm` |
+| [helm-v4.3.3-linux-arm64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm64.tar.gz.asc) | 265 B | `native/linux/arm64` |
+| [helm-v4.3.3-linux-arm64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm64.tar.gz.sha256.asc) | 265 B | `native/linux/arm64` |
+| [helm-v4.3.3-linux-arm64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-arm64.tar.gz.sha256sum.asc) | 265 B | `native/linux/arm64` |
+| [helm-v4.3.3-linux-loong64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-loong64.tar.gz.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-loong64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-loong64.tar.gz.sha256.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-loong64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-loong64.tar.gz.sha256sum.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-ppc64le.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-ppc64le.tar.gz.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-ppc64le.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-ppc64le.tar.gz.sha256.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-ppc64le.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-ppc64le.tar.gz.sha256sum.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-riscv64.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-riscv64.tar.gz.asc) | 265 B | `native/linux/riscv64` |
+| [helm-v4.3.3-linux-riscv64.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-riscv64.tar.gz.sha256.asc) | 265 B | `native/linux/riscv64` |
+| [helm-v4.3.3-linux-riscv64.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-riscv64.tar.gz.sha256sum.asc) | 265 B | `native/linux/riscv64` |
+| [helm-v4.3.3-linux-s390x.tar.gz.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-s390x.tar.gz.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-s390x.tar.gz.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-s390x.tar.gz.sha256.asc) | 265 B | `other` |
+| [helm-v4.3.3-linux-s390x.tar.gz.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-linux-s390x.tar.gz.sha256sum.asc) | 265 B | `other` |
+| [helm-v4.3.3-windows-amd64.zip.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-amd64.zip.asc) | 265 B | `native/win/x64` |
+| [helm-v4.3.3-windows-amd64.zip.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-amd64.zip.sha256.asc) | 265 B | `native/win/x64` |
+| [helm-v4.3.3-windows-amd64.zip.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-amd64.zip.sha256sum.asc) | 265 B | `native/win/x64` |
+| [helm-v4.3.3-windows-arm64.zip.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-arm64.zip.asc) | 265 B | `native/win/arm64` |
+| [helm-v4.3.3-windows-arm64.zip.sha256.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-arm64.zip.sha256.asc) | 265 B | `native/win/arm64` |
+| [helm-v4.3.3-windows-arm64.zip.sha256sum.asc](https://github.com/helm/helm/releases/download/v4.3.3/helm-v4.3.3-windows-arm64.zip.sha256sum.asc) | 265 B | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -113,4 +113,4 @@ helm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:47:10Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:23:57Z._
