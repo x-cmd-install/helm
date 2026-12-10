@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.22.2` (2026-12-06)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,822 · **Forks**: 7,997 · **Open issues**: 8,566 · **Contributors**: 861
+- **Stars**: 30,823 · **Forks**: 7,999 · **Open issues**: 8,573 · **Contributors**: 861
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4890 · **Open PRs**: 273 · **Closed issues**: 8295 · **Open issues**: 271 · **Commits**: 10068
+- **Releases**: 260 · **Merged PRs**: 4892 · **Open PRs**: 275 · **Closed issues**: 8298 · **Open issues**: 275 · **Commits**: 10069
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 31 | 87 | 1 | 27 | 35 |
-| last60d | 2026-10-10 | 5 | 74 | 152 | 3 | 46 | 65 |
-| 90d | 2026-09-10 | 6 | 114 | 183 | 8 | 60 | 88 |
-| last180d | 2026-06-12 | 17 | 306 | 244 | 57 | 88 | 386 |
-| 360d | 2025-12-14 | 30 | 532 | 259 | 158 | 116 | 851 |
-| last720d | 2024-12-19 | 59 | 1108 | 265 | 537 | 146 | 2274 |
+| 30d | 2026-11-10 | 3 | 32 | 84 | 2 | 32 | 36 |
+| last60d | 2026-10-11 | 5 | 76 | 155 | 6 | 50 | 66 |
+| 90d | 2026-09-11 | 5 | 111 | 186 | 11 | 64 | 89 |
+| last180d | 2026-06-13 | 15 | 308 | 246 | 59 | 92 | 387 |
+| 360d | 2025-12-15 | 30 | 533 | 261 | 159 | 120 | 852 |
+| last720d | 2024-12-20 | 59 | 1098 | 267 | 537 | 150 | 2269 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:20:28Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:49:59Z._
