@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 30,793 · **Forks**: 8,000 · **Open issues**: 8,597 · **Contributors**: 864
+- **Stars**: 30,792 · **Forks**: 8,002 · **Open issues**: 8,598 · **Contributors**: 864
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4910 · **Open PRs**: 312 · **Closed issues**: 8323 · **Open issues**: 274 · **Commits**: 10081
+- **Releases**: 260 · **Merged PRs**: 4910 · **Open PRs**: 313 · **Closed issues**: 8323 · **Open issues**: 275 · **Commits**: 10081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 36 | 106 | 6 | 42 | 32 |
-| last60d | 2026-10-21 | 3 | 78 | 175 | 9 | 66 | 62 |
-| 90d | 2026-09-21 | 5 | 114 | 221 | 15 | 77 | 90 |
-| last180d | 2026-06-23 | 13 | 307 | 281 | 67 | 98 | 346 |
-| 360d | 2025-12-25 | 30 | 541 | 300 | 170 | 127 | 842 |
-| last720d | 2024-12-30 | 59 | 1105 | 305 | 549 | 158 | 2249 |
+| 30d | 2026-11-21 | 2 | 36 | 107 | 6 | 42 | 32 |
+| last60d | 2026-10-22 | 3 | 78 | 175 | 9 | 66 | 62 |
+| 90d | 2026-09-22 | 5 | 114 | 221 | 15 | 78 | 90 |
+| last180d | 2026-06-24 | 13 | 306 | 283 | 67 | 99 | 346 |
+| 360d | 2025-12-26 | 30 | 540 | 301 | 170 | 128 | 842 |
+| last720d | 2024-12-31 | 59 | 1103 | 306 | 547 | 159 | 2245 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:53:18Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:28:19Z._
