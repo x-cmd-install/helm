@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.22.2` (2026-12-06)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,792 · **Forks**: 8,002 · **Open issues**: 8,598 · **Contributors**: 864
+- **Stars**: 30,815 · **Forks**: 8,005 · **Open issues**: 8,598 · **Contributors**: 864
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4910 · **Open PRs**: 313 · **Closed issues**: 8323 · **Open issues**: 275 · **Commits**: 10081
+- **Releases**: 260 · **Merged PRs**: 4911 · **Open PRs**: 314 · **Closed issues**: 8327 · **Open issues**: 271 · **Commits**: 10082
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 36 | 107 | 6 | 42 | 32 |
-| last60d | 2026-10-22 | 3 | 78 | 175 | 9 | 66 | 62 |
-| 90d | 2026-09-22 | 5 | 114 | 221 | 15 | 78 | 90 |
-| last180d | 2026-06-24 | 13 | 306 | 283 | 67 | 99 | 346 |
-| 360d | 2025-12-26 | 30 | 540 | 301 | 170 | 128 | 842 |
-| last720d | 2024-12-31 | 59 | 1103 | 306 | 547 | 159 | 2245 |
+| 30d | 2026-11-22 | 2 | 36 | 108 | 6 | 41 | 33 |
+| last60d | 2026-10-23 | 3 | 79 | 174 | 9 | 65 | 63 |
+| 90d | 2026-09-23 | 5 | 115 | 222 | 13 | 78 | 91 |
+| last180d | 2026-06-25 | 13 | 307 | 284 | 66 | 99 | 347 |
+| 360d | 2025-12-27 | 30 | 540 | 302 | 174 | 124 | 843 |
+| last720d | 2025-01-01 | 59 | 1102 | 307 | 550 | 155 | 2244 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:28:19Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:32:26Z._
