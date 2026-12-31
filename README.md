@@ -14,11 +14,11 @@ x install helm
 
 ## Code insight
 
-Total: **95,092** lines of code across **1350** files in the top 5 languages.
+Total: **95,164** lines of code across **1350** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 84,893 | 17,729 | 13,865 | 574 |
+| Go | 84,965 | 17,737 | 13,869 | 574 |
 | Yaml | 7,638 | 827 | 367 | 702 |
 | Bash | 728 | 131 | 83 | 3 |
 | Pan | 623 | 4 | 101 | 53 |
@@ -26,7 +26,7 @@ Total: **95,092** lines of code across **1350** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **9.2 / 10**
+Overall score: **8.9 / 10**
 
 Lowest-scoring checks:
 
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.22.2` (2026-12-06)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-30
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,831 · **Forks**: 8,028 · **Open issues**: 8,608 · **Contributors**: 865
+- **Stars**: 30,829 · **Forks**: 8,030 · **Open issues**: 8,612 · **Contributors**: 865
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4914 · **Open PRs**: 353 · **Closed issues**: 8332 · **Open issues**: 276 · **Commits**: 10084
+- **Releases**: 260 · **Merged PRs**: 4915 · **Open PRs**: 359 · **Closed issues**: 8335 · **Open issues**: 277 · **Commits**: 10085
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 26 | 131 | 7 | 43 | 31 |
-| last60d | 2026-10-31 | 3 | 67 | 207 | 10 | 70 | 61 |
-| 90d | 2026-10-01 | 5 | 105 | 264 | 15 | 83 | 90 |
-| last180d | 2026-07-03 | 13 | 303 | 323 | 61 | 105 | 328 |
-| 360d | 2026-01-04 | 30 | 538 | 341 | 174 | 130 | 830 |
-| last720d | 2025-01-09 | 58 | 1089 | 346 | 547 | 160 | 2175 |
+| 30d | 2026-12-01 | 2 | 26 | 139 | 7 | 46 | 33 |
+| last60d | 2026-11-01 | 3 | 68 | 214 | 11 | 73 | 63 |
+| 90d | 2026-10-02 | 5 | 105 | 269 | 16 | 83 | 92 |
+| last180d | 2026-07-04 | 13 | 304 | 328 | 62 | 108 | 330 |
+| 360d | 2026-01-05 | 30 | 539 | 347 | 176 | 132 | 832 |
+| last720d | 2025-01-10 | 58 | 1088 | 352 | 549 | 161 | 2174 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:26Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:23Z._
