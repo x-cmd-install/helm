@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.22.2` (2026-12-06)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,829 · **Forks**: 8,030 · **Open issues**: 8,612 · **Contributors**: 865
+- **Stars**: 30,831 · **Forks**: 8,030 · **Open issues**: 8,614 · **Contributors**: 864
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4915 · **Open PRs**: 359 · **Closed issues**: 8335 · **Open issues**: 277 · **Commits**: 10085
+- **Releases**: 260 · **Merged PRs**: 4916 · **Open PRs**: 360 · **Closed issues**: 8335 · **Open issues**: 279 · **Commits**: 10087
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 26 | 139 | 7 | 46 | 33 |
-| last60d | 2026-11-01 | 3 | 68 | 214 | 11 | 73 | 63 |
-| 90d | 2026-10-02 | 5 | 105 | 269 | 16 | 83 | 92 |
-| last180d | 2026-07-04 | 13 | 304 | 328 | 62 | 108 | 330 |
-| 360d | 2026-01-05 | 30 | 539 | 347 | 176 | 132 | 832 |
-| last720d | 2025-01-10 | 58 | 1088 | 352 | 549 | 161 | 2174 |
+| 30d | 2026-12-02 | 2 | 28 | 139 | 7 | 47 | 35 |
+| last60d | 2026-11-02 | 3 | 67 | 211 | 10 | 75 | 65 |
+| 90d | 2026-10-03 | 5 | 107 | 269 | 16 | 84 | 94 |
+| last180d | 2026-07-05 | 13 | 306 | 329 | 62 | 110 | 332 |
+| 360d | 2026-01-06 | 30 | 537 | 348 | 175 | 134 | 834 |
+| last720d | 2025-01-11 | 58 | 1088 | 353 | 549 | 163 | 2175 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:25:23Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:08Z._
