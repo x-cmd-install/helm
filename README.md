@@ -14,7 +14,7 @@ x install helm
 
 ## Code insight
 
-Total: **95,164** lines of code across **1350** files in the top 5 languages.
+Total: **95,165** lines of code across **1350** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.22.2` (2026-12-06)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-02
 - **Assets in release**: 36
 
 ## Popularity
 
-- **Stars**: 30,831 · **Forks**: 8,030 · **Open issues**: 8,614 · **Contributors**: 864
+- **Stars**: 30,834 · **Forks**: 8,034 · **Open issues**: 8,615 · **Contributors**: 864
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 4916 · **Open PRs**: 360 · **Closed issues**: 8335 · **Open issues**: 279 · **Commits**: 10087
+- **Releases**: 260 · **Merged PRs**: 4917 · **Open PRs**: 364 · **Closed issues**: 8335 · **Open issues**: 280 · **Commits**: 10088
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 28 | 139 | 7 | 47 | 35 |
-| last60d | 2026-11-02 | 3 | 67 | 211 | 10 | 75 | 65 |
-| 90d | 2026-10-03 | 5 | 107 | 269 | 16 | 84 | 94 |
-| last180d | 2026-07-05 | 13 | 306 | 329 | 62 | 110 | 332 |
-| 360d | 2026-01-06 | 30 | 537 | 348 | 175 | 134 | 834 |
-| last720d | 2025-01-11 | 58 | 1088 | 353 | 549 | 163 | 2175 |
+| 30d | 2026-12-03 | 2 | 29 | 138 | 7 | 48 | 37 |
+| last60d | 2026-11-03 | 3 | 68 | 215 | 10 | 76 | 67 |
+| 90d | 2026-10-04 | 5 | 108 | 271 | 16 | 85 | 96 |
+| last180d | 2026-07-06 | 13 | 303 | 332 | 62 | 111 | 334 |
+| 360d | 2026-01-07 | 30 | 538 | 352 | 175 | 135 | 836 |
+| last720d | 2025-01-12 | 58 | 1089 | 357 | 549 | 164 | 2175 |
 
 ## Release assets
 
@@ -113,4 +113,4 @@ Install metadata for helm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:54:08Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:28:29Z._
